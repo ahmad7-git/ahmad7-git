@@ -2,7 +2,7 @@
 
 Étudiant en **Génie Logiciel et Architecture Cloud à SUPINFO Lille**, je m'intéresse à l'automatisation, au déploiement continu et à la création d'applications fiables.
 
-Je recherche une **alternance DevOps / Cloud de 1 à 3 ans à partir de septembre 2026**, dans les **Hauts-de-France ou à Paris**, au rythme d'une semaine en école et d'une semaine en entreprise.
+Je recherche une **alternance DevOps / Cloud de 1 à 3 ans dès maintenant**, dans les **Hauts-de-France ou à Paris**, au rythme d'une semaine en école et d'une semaine en entreprise.
 
 ## Compétences techniques
 
@@ -21,6 +21,13 @@ Je recherche une **alternance DevOps / Cloud de 1 à 3 ans à partir de septembr
 - Conteneurisation d'applications avec Docker
 - Développement avec Symfony et Doctrine
 - Optimisation de requêtes SQL Server, avec une réduction de 25 % du temps de traitement
+
+### Stagiaire développement web — Groupe Rossel / La Voix du Nord
+
+*Juin à août 2025*
+
+- Développement et maintenance de sites responsive en JavaScript et PHP
+- Amélioration des performances et de l'accessibilité
 
 ### Étudiant vacataire — Université de Lille
 
@@ -49,12 +56,13 @@ Optimisation et fiabilisation d'une application métier pendant mon stage. Le co
 ## Formation
 
 - **2026 — aujourd'hui :** Programme Grande École, Génie Logiciel et Architecture Cloud — SUPINFO Lille
-- **2025 — 2026 :** Licence 2 Informatique — Université de Lille
+- **2024 — 2026 :** Licence Informatique — Université de Lille
 - **2022 — 2024 :** PEIP, prépa ingénieur MPCSI — Polytech Lille
 
 ## Me contacter
 
 - [Découvrir mon portfolio](https://ahmad7-git.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/ahmed-sylla-897848250)
+- [E-mail professionnel](mailto:ahmed.sylla@supinfo.com)
 
 Je suis disponible pour échanger autour d'une opportunité en **DevOps, Cloud, automatisation ou développement logiciel**.
