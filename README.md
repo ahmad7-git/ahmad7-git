@@ -1,26 +1,27 @@
 # Bonjour, je suis Ahmed Sylla 👋
 
-Étudiant en **Génie Logiciel et Architecture Cloud à SUPINFO Lille**, je m'intéresse à l'automatisation, au déploiement continu et à la création d'applications fiables.
+Étudiant en **BUT Science des données, parcours VCOD** (Visualisation et Conception d'Outils Décisionnels) à l'**IUT de Roubaix – Université de Lille**, je conçois des outils d'aide à la décision : SQL, modélisation décisionnelle, entrepôts de données et tableaux de bord. J'y ajoute des compétences DevOps et Cloud pour automatiser et fiabiliser les flux de données.
 
-Je recherche une **alternance DevOps / Cloud de 1 à 3 ans dès maintenant**, dans les **Hauts-de-France ou à Paris**, au rythme d'une semaine en école et d'une semaine en entreprise.
+Je recherche un **stage de 12 semaines minimum à partir d'avril 2027**, avec la possibilité de poursuivre en **alternance en BUT 3 dès septembre 2027**, en **Data Analyst, BI ou Data Engineering**, dans les Hauts-de-France, en Île-de-France ou ailleurs en France.
 
 ## Compétences techniques
 
-- **DevOps et Cloud :** Azure DevOps, CI/CD, Docker, Docker Compose, Git
-- **Développement :** JavaScript, React, Symfony, Python, Java
-- **Données :** SQL Server, Doctrine
-- **Méthodes :** automatisation, conteneurisation, tests et travail en équipe
+- **Données et BI :** SQL Server, Power BI, Power Query, Qlik Sense, SSIS, Excel (TCD, RECHERCHEX)
+- **Modélisation décisionnelle :** Data Warehouse, DataMarts, modèle en étoile, ETL
+- **Analyse :** Python, SAS, RStudio, statistiques
+- **DevOps et Cloud :** Azure DevOps, CI/CD, Docker, Git
+- **Développement :** JavaScript, React, Symfony
 
 ## Expérience
 
-### Stagiaire DevOps — Groupe Rossel / La Voix du Nord
+### Stagiaire au service informatique — Groupe Rossel / La Voix du Nord
 
-*Mai à août 2026*
+*Mai à août 2026 · Application ANOVA*
 
-- Conception de pipelines CI/CD avec Azure DevOps
-- Conteneurisation d'applications avec Docker
-- Développement avec Symfony et Doctrine
 - Optimisation de requêtes SQL Server, avec une réduction de 25 % du temps de traitement
+- Analyse des tickets clients et collaborateurs pour cadrer les évolutions de l'application
+- Automatisation des déploiements avec Azure DevOps et conteneurisation avec Docker
+- Développement avec Symfony et Doctrine
 
 ### Stagiaire développement web — Groupe Rossel / La Voix du Nord
 
@@ -36,6 +37,10 @@ Je recherche une **alternance DevOps / Cloud de 1 à 3 ans dès maintenant**, da
 - Prise de notes et accompagnement d'étudiants en situation de handicap
 
 ## Projets sélectionnés
+
+### [Entrepôt de données Chinook](https://ahmad7-git.github.io/projets/sae-datawarehouse.html) — SAÉ VCOD, en cours
+
+Chaîne ETL SSIS en trois couches (DSA, ODS, DWH) pour alimenter un entrepôt de données à partir de la base Chinook, puis restitution dans Power BI.
 
 ### [Le Nuage Doux](https://github.com/ahmad7-git/le-nuage-doux)
 
@@ -55,7 +60,7 @@ Optimisation et fiabilisation d'une application métier pendant mon stage. Le co
 
 ## Formation
 
-- **2026 — aujourd'hui :** Programme Grande École, Génie Logiciel et Architecture Cloud — SUPINFO Lille
+- **Depuis septembre 2026 :** BUT Science des données, parcours VCOD — IUT de Roubaix, Université de Lille
 - **2024 — 2026 :** Licence Informatique — Université de Lille
 - **2022 — 2024 :** PEIP, prépa ingénieur MPCSI — Polytech Lille
 
@@ -63,6 +68,6 @@ Optimisation et fiabilisation d'une application métier pendant mon stage. Le co
 
 - [Découvrir mon portfolio](https://ahmad7-git.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/ahmed-sylla-897848250)
-- [E-mail professionnel](mailto:ahmed.sylla@supinfo.com)
+- [E-mail](mailto:ahmed.sylla.etu@univ-lille.fr)
 
-Je suis disponible pour échanger autour d'une opportunité en **DevOps, Cloud, automatisation ou développement logiciel**.
+Je suis disponible pour échanger autour d'une opportunité en **Data Analyst, BI ou Data Engineering**.
