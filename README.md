@@ -1,6 +1,6 @@
 # Bonjour, je suis Ahmed Sylla 👋
 
-Étudiant en **BUT Science des données, parcours VCOD** (Visualisation et Conception d'Outils Décisionnels) à l'**IUT de Roubaix – Université de Lille**, je conçois des outils d'aide à la décision : SQL, modélisation décisionnelle, entrepôts de données et tableaux de bord. J'y ajoute des compétences DevOps et Cloud pour automatiser et fiabiliser les flux de données.
+Étudiant en **BUT Science des données, parcours VCOD** (Visualisation et Conception d'Outils Décisionnels) à l'**IUT de Roubaix - Université de Lille**, je conçois des outils d'aide à la décision : SQL, modélisation décisionnelle, entrepôts de données et tableaux de bord. J'y ajoute des compétences DevOps et Cloud pour automatiser et fiabiliser les flux de données.
 
 Je recherche un **stage de 12 semaines minimum à partir d'avril 2027**, avec la possibilité de poursuivre en **alternance en BUT 3 dès septembre 2027**, en **Data Analyst, BI ou Data Engineering**, dans les Hauts-de-France, en Île-de-France ou ailleurs en France.
 
@@ -14,7 +14,7 @@ Je recherche un **stage de 12 semaines minimum à partir d'avril 2027**, avec la
 
 ## Expérience
 
-### Stagiaire au service informatique — Groupe Rossel / La Voix du Nord
+### Stagiaire au service informatique - Groupe Rossel / La Voix du Nord
 
 *Mai à août 2026 · Application ANOVA*
 
@@ -23,14 +23,14 @@ Je recherche un **stage de 12 semaines minimum à partir d'avril 2027**, avec la
 - Automatisation des déploiements avec Azure DevOps et conteneurisation avec Docker
 - Développement avec Symfony et Doctrine
 
-### Stagiaire développement web — Groupe Rossel / La Voix du Nord
+### Stagiaire développement web - Groupe Rossel / La Voix du Nord
 
 *Juin à août 2025*
 
 - Développement et maintenance de sites responsive en JavaScript et PHP
 - Amélioration des performances et de l'accessibilité
 
-### Étudiant vacataire — Université de Lille
+### Étudiant vacataire - Université de Lille
 
 *Septembre 2025 à avril 2026*
 
@@ -38,7 +38,7 @@ Je recherche un **stage de 12 semaines minimum à partir d'avril 2027**, avec la
 
 ## Projets sélectionnés
 
-### [Entrepôt de données Chinook](https://ahmad7-git.github.io/projets/sae-datawarehouse.html) — SAÉ VCOD, en cours
+### [Entrepôt de données Chinook](https://ahmad7-git.github.io/projets/sae-datawarehouse.html) - SAÉ VCOD, en cours
 
 Chaîne ETL SSIS en trois couches (DSA, ODS, DWH) pour alimenter un entrepôt de données à partir de la base Chinook, puis restitution dans Power BI.
 
@@ -60,9 +60,9 @@ Optimisation et fiabilisation d'une application métier pendant mon stage. Le co
 
 ## Formation
 
-- **Depuis septembre 2026 :** BUT Science des données, parcours VCOD — IUT de Roubaix, Université de Lille
-- **2024 — 2026 :** Licence Informatique — Université de Lille
-- **2022 — 2024 :** PEIP, prépa ingénieur MPCSI — Polytech Lille
+- **Depuis septembre 2026 :** BUT Science des données, parcours VCOD - IUT de Roubaix, Université de Lille
+- **2024 - 2026 :** Licence Informatique - Université de Lille
+- **2022 - 2024 :** PEIP, prépa ingénieur MPCSI - Polytech Lille
 
 ## Me contacter
 
